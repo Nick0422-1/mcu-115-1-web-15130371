@@ -3,12 +3,14 @@
 div {
   &.content {
     display: flex;
-    justify-content: space-between;
+    flex-direction: var(--about-flex-direction, row);
+    justify-content: var(--about-flex-justify-content);
+    align-items: var(--about-align-items, stretch);
     gap: 50px;
   }
 
   &.introduce {
-    width: 50%;
+    width: var(--introduce-width);
 
     div.card {
       display: flex;
@@ -35,8 +37,8 @@ div {
   }
 }
 &.skills {
-    margin-right: 4rem;
-    width: 50%;
+   margin-right: var(--skills-margin-right);
+    width: var(--skills-width);
     display: flex;
     flex-direction: column;
     gap: 2rem;
